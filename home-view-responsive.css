@@ -1,0 +1,310 @@
+
+/* Hamburger Menu Styles */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+@media screen and(max-width: 1500){
+    
+}
+@media screen and (max-width: 1300px) {}
+
+
+
+@media screen and(max-width: 1024px) {
+    nav ul{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+
+    }
+    nav ul li {
+        margin: 0 6px;
+    }
+    #logo-text{
+        font-size: 30px;
+    }
+    #home-button1{
+        position: fixed;
+        left: 100px;
+    }
+    #home-button2{
+        position: fixed;
+        right: 105px;
+    }
+    #chami, #taipao, #habhab {
+        width: 300px;
+        height: 250px;
+    }
+    #recent-text{
+        font-size: 50px;
+        padding-top: 40px;
+    }
+    #review-text{
+        padding-top: 40px;
+        font-size: 50px;
+    }
+    #footer-page{
+        margin-left: 0;
+        padding-left: 0;
+    }
+    #footer-name{
+        margin-right: 0;
+        padding-right: 0;
+    }
+    #footer-page p{
+        margin-left: 0;
+        margin-right: 0;
+    }
+    #footer-header{
+        margin-left: 30px;
+    }
+    #footer-main{
+        padding: 0;
+    }
+    .footer{
+        width: 100%;
+    }
+    #footer-pics{
+        margin-left: 0;
+    }
+    #footer-utility{
+        margin-left: 0;
+    }
+    #review-text{
+        font-size: 25px;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    #recent-review{
+        margin-top: 25px;
+    }
+    .home-content{
+        height: 120rem;
+    }
+
+    
+
+
+
+    
+
+
+}
+
+/* For tablets (up to 768px) */
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-image: url('background.png');
+        background-size: cover;
+        background-position: center;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 10px 0;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    #logo-text {
+        margin-left: 100px;
+        font-size: 40px;
+        text-align: center;
+    }
+
+    #chami, #taipao, #habhab {
+        width: 250px;
+        height: 250px;
+        margin-left: 0;
+    }
+
+    #shape {
+        width: 75vh;
+        height: 60vh;
+    }
+
+    #home-button1 {
+        position: fixed;
+        left: 30px;
+    }
+
+    #home-button2 {
+        position: fixed;
+        right: 15px;
+    }
+
+    #recent-post {
+        font-size: 45px;
+    }
+
+    #burger {
+        width: 50vh;
+        height: 40vh;
+        margin-left: 35px;
+    }
+
+    #recent-text, #review-text {
+        font-size: 55px;
+    }
+
+    #recent-review {
+        margin-top: 25px;
+    }
+
+    .footer-content {
+        padding: 20px;
+    }
+
+    #footer-name {
+        font-size: 35px;
+    }
+
+    #footer-text {
+        font-size: 12px;
+    }
+
+    #credits {
+        font-size: 12px;
+    }
+
+    .footer-info, #footer-pages, #footer-utility {
+        flex: 1 1 100%;
+    }
+
+    #footer-utility {
+        margin-bottom: 100px;
+    }
+
+    #footer-pics {
+        position: absolute;
+        bottom: 9rem;
+        right: 5rem;
+    }
+
+    #footer-pics img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .our-socials a {
+        font-size: 25px;
+    }
+
+    #footer-page {
+        margin-left: 0;
+        position: absolute;
+        bottom: 35rem;
+        right: 5rem;
+    }
+    #pages-text{
+        font-size: 27px;
+        padding-left: 0;
+    }
+    
+}
+
+/* For small mobile screens (up to 425px) */
+@media screen and (max-width: 425px) {
+    .top-bar p {
+        font-size: 12px;
+    }
+
+    .social-icons {
+        display: none;
+    }
+
+    #burger {
+        width: 38vh;
+        height: 35vh;
+        margin-left: 95px;
+        margin-top: 40px;
+    }
+
+    #shape {
+        width: 50vh;
+        height: 50vh;
+    }
+
+    #home-button1 {
+        position: fixed;
+        left: 0;
+    }
+
+    #home-button2 {
+        position: fixed;
+        right: 0;
+    }
+
+    #recent-text {
+        font-size: 35px;
+    }
+
+    #review-text {
+        font-size: 35px;
+    }
+
+    #chami, #taipao, #habhab {
+        width: 299px;
+        height: 150px;
+        margin-left: 0;
+        border-radius: 35px;
+    }
+
+    #footer-header{
+        margin-top: 0;
+    }
+
+    #footer-utility {
+        position: absolute;
+        bottom: 569px;
+        left: 0;
+        margin-top: 0;
+    }
+
+    #footer-page {
+        margin-left: 25px;
+    }
+
+    #footer-pics {
+        margin: 0;
+        margin-left: 0px;
+        margin-bottom: 50px;
+    }
+
+    #insta-image {
+        margin-left: 10px;
+    }
+    #footer-pics{
+        position: absolute;
+        bottom: 8rem;
+        left: 110px;
+    }
+
+    .our-socials {
+        left: 140px;
+    }
+    .footer{
+        height: 100rem;
+    }
+    #pages-text{
+        font-size: 22px;
+        padding-left: 0;
+    }
+}
+

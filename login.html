@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+    <style>
+        body{
+            background-color: gray;
+        }
+    </style>
+    
+
+    <title>Log in Trial</title>
+</head>
+<body>
+    <section id="login-form">
+        <!-- Background div for login -->
+        <div id="log-in" style="display: flex; align-items: center; gap: 0;">
+            <!-- Logo Section -->
+            <div id="logo">
+                <img src="pictures/wifi.png" alt="logo" id="login-logo">
+                <h2><i>Café <br> Escolaire</i></h2>
+            </div>
+            <!-- Login Form Container -->
+            <div class="login-container" id="loginFormContainer" style="flex: 2; display: block;">
+                <h2><i>Login</i></h2>
+                <form id="loginForm" onsubmit="return validateLoginForm()">
+                    <div class="input-group">
+                        <input type="text" id="username" name="username" placeholder="Email :" required>
+                        <span id="usernameError" style="color: red; font-size: 12px;"></span>
+                    </div>  
+                    <div class="input-group">
+                        <input type="password" id="password" name="password" placeholder="Password :" required>
+                        <span id="passwordError" style="color: red; font-size: 12px;"></span>
+                    </div>
+                    <div class="remember-me">
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+                        <label for="rememberMe">Remember Me</label>
+                        <p style="color: #ddd; font-size: 14px; margin-left: 50px;">Forget Password</p>
+                    </div>
+                    <div class="submit-group">
+                        <button type="submit"><a href="index.html" target="_self" id="login-text">Login</a></button>
+                        <button type="button" id="signupBtn" aria-controls="registrationFormContainer" aria-expanded="false" onclick="showRegistrationForm()">Sign Up</button>
+                    </div>
+                </form>
+  
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://google.com" target="_blank"><i class="fab fa-google"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+
+                <!-- registration panel moved to be a sibling of .login-container -->
+
+            </div>
+
+            <div class="reg-container" id="registrationFormContainer" role="dialog" aria-modal="false" aria-hidden="true" hidden aria-labelledby="regHeading">
+                <h2 id="regHeading">Sign Up</h2>
+                <form id="registrationForm" onsubmit="return validateRegistrationForm()">
+                    <div class="input-group">
+                        <input type="text" id="regUsername" name="username" placeholder="Username" autocomplete="username" inputmode="text" required>
+                        <span id="regUsernameError" class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="regEmail" name="email" placeholder="Email (you@example.com)" autocomplete="email" inputmode="email" required>
+                        <span id="emailError" class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="regBday" name="bday" placeholder="Birthday: 00/00/0000" inputmode="numeric" autocomplete="bday" required>
+                        <span id="regBdayError" class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="regPassword" name="password" placeholder="Password:" required>
+                        <span id="regPasswordError" class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password:" required>
+                        <span id="confirmPasswordError" class="field-error" aria-live="polite"></span>
+                    </div>
+                    <div class="condition">
+                        <input type="checkbox" id="condition" name="condition">
+                        <label for="condition">I agree with the terms and conditions</label>
+                    </div>
+                    <div class="signupBtn">
+                        <button type="submit" onclick="showLoginForm()">Sign Up</button>
+                        <button type="button" class="btn-cancel" onclick="showLoginForm()">Back to Login</button>
+                        <p>or login with</p>
+                    </div>
+                    <div class="social-icons-register">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://google.com" target="_blank"><i class="fab fa-google"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </form>
+            </div>
+        </div> 
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>

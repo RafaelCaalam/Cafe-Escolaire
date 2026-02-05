@@ -1,0 +1,385 @@
+.menu-section {
+    padding: 60px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 30px;
+    color: black;
+}
+
+
+.menu-items {
+    display: flex;
+    justify-content: flex-start; 
+    gap: 30px;
+    overflow-x: auto; 
+    padding-top: 10px;
+    padding-left: 70px;
+    scroll-snap-type: x mandatory; 
+}
+
+.menu-item {
+    text-align: center;
+    font-size: 17.5px;
+    /* transform: translateX(-50px); */
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.menu-item img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.menu-item img:hover {
+    transform: scale(1.1); 
+}
+
+.menu-item p {
+    margin: 10px 0;
+}
+
+.menu-item p:last-child {
+    font-weight: bold;
+}
+
+.drink-section {
+    background-color: #fff;
+    text-align: center;
+    margin: 0;
+}
+
+.drink-section h2 {
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.drink-items {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    overflow-x: auto;
+    padding-top: 10px;
+    padding-left: 70px;
+    scroll-snap-type: x mandatory; 
+}
+
+.drink-item {
+    min-width: 250px; 
+    text-align: center;
+    font-size: 17.5px;
+    /* transform: translateX(-50px); */
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.drink-item img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.drink-item img:hover {
+    transform: scale(1.1); 
+}
+
+.drink-item p {
+    margin: 10px 0;
+}
+
+.drink-item p:last-child {
+    font-weight: bold;
+}
+
+/* desserts */
+.dessert-section {
+    background-color: #fff;
+    text-align: center;
+}
+
+.dessert-section h2 {
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.dessert-items {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    overflow-x: auto;
+    padding-top: 10px;
+    padding-left: 70px;
+    scroll-snap-type: x mandatory; 
+}
+
+.dessert-item {
+    min-width: 250px; 
+    text-align: center;
+    font-size: 17.5px;
+    /* transform: translateX(-50px); */
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.dessert-item img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.dessert-item img:hover {
+    transform: scale(1.1); 
+}
+
+.dessert-item p {
+    margin: 10px 0;
+}
+
+.dessert-item p:last-child {
+    font-weight: bold;
+}
+
+/* end desert */
+/* old favorites*/
+.old-favorites-section {
+    background-color: #fff;
+    text-align: center;
+}
+
+.old-favorites-section h2 {
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.old-favorites-items {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    overflow-x: auto;
+    padding-top: 10px;
+    padding-left: 70px;
+    scroll-snap-type: x mandatory; 
+}
+
+.old-favorites-item {
+    min-width: 250px; 
+    text-align: center;
+    font-size: 17.5px;
+    /* transform: translateX(-50px); */
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.old-favorites-item img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.old-favorites-item img:hover {
+    transform: scale(1.1); 
+}
+
+.old-favorites-item p {
+    margin: 10px 0;
+}
+
+.old-favorites-item p:last-child {
+    font-weight: bold;
+}
+
+
+#text-menu{
+    text-align: center;
+    align-items: center;
+    margin-top: 250px;
+    font-weight: bold;
+    color: white;
+    font-size: 40px;
+
+}
+#text-menu{
+    font-size: 35px;
+    margin-top: 150px;
+    color : white;
+    font-weight: 500px;
+
+}
+#title-menu{
+    margin-top: 30px;
+    font-size: 120px;
+    color: white;
+    font-weight: 400;
+}
+
+/* --------------------------------------------------
+   Per-section independent vertical scrolling
+   - Each major section becomes a scrollable panel (75vh)
+   - Horizontal carousels inside sections remain unchanged
+   -------------------------------------------------- */
+.menu-section,
+.drink-section,
+.dessert-section,
+.old-favorites-section {
+    box-sizing: border-box;
+    max-height: 75vh;       /* responsive panel height (changeable) */
+    overflow-y: auto;      /* gives each section its own vertical scrollbar */
+    overflow-x: hidden;    /* keep horizontal carousels from enlarging the parent */
+    scroll-behavior: smooth;
+    padding-right: 16px;   /* prevents content from sitting under the scrollbar */
+}
+
+/* ensure inner horizontal scrollers stay within parents */
+.menu-items,
+.drink-items,
+.dessert-items,
+.old-favorites-items {
+    max-width: 100%;
+}
+
+/* WebKit scrollbar styling (optional) */
+.menu-section::-webkit-scrollbar,
+.drink-section::-webkit-scrollbar,
+.dessert-section::-webkit-scrollbar,
+.old-favorites-section::-webkit-scrollbar {
+    width: 12px;
+}
+.menu-section::-webkit-scrollbar-track,
+.drink-section::-webkit-scrollbar-track,
+.dessert-section::-webkit-scrollbar-track,
+.old-favorites-section::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+.menu-section::-webkit-scrollbar-thumb,
+.drink-section::-webkit-scrollbar-thumb,
+.dessert-section::-webkit-scrollbar-thumb,
+.old-favorites-section::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+.menu-section::-webkit-scrollbar-thumb:hover,
+.drink-section::-webkit-scrollbar-thumb:hover,
+.dessert-section::-webkit-scrollbar-thumb:hover,
+.old-favorites-section::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Firefox */
+.menu-section,
+.drink-section,
+.dessert-section,
+.old-favorites-section {
+    scrollbar-width: thin;
+    scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+/* optional: keep section headings visible while scrolling */
+.menu-section h2,
+.drink-section h2,
+.dessert-section h2,
+.old-favorites-section h2 {
+    position: relative;
+    top: 0;
+    background: #fff;
+    z-index: 2;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* ------------------------
+   Mobile / small-screen fixes
+   - Prevent page horizontal overflow
+   - Make menu images responsive and stop overlap
+   - Keep horizontal carousels functional but contained
+   ------------------------ */
+@media (max-width: 768px) {
+    .menu-section,
+    .drink-section,
+    .dessert-section,
+    .old-favorites-section {
+        padding: 24px 16px;
+    }
+
+    /* remove large left padding that causes page overflow */
+    .menu-items,
+    .drink-items,
+    .dessert-items,
+    .old-favorites-items {
+        padding-left: 16px;
+        padding-right: 16px;
+        gap: 16px;
+        scroll-padding-inline: 16px; /* visible snap padding */
+    }
+
+    /* make each card size relative to the viewport so it cannot overflow the page */
+    .menu-item,
+    .drink-item,
+    .dessert-item,
+    .old-favorites-item {
+        flex: 0 0 clamp(220px, 72%, 320px);
+        min-width: 200px;
+        max-width: 320px;
+        box-sizing: border-box;
+    }
+
+    /* responsive images (preserve aspect ratio, stop overlap) */
+    .menu-item img,
+    .drink-item img,
+    .dessert-item img,
+    .old-favorites-item img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3/2;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+@media (max-width: 420px) {
+    .menu-section,
+    .drink-section,
+    .dessert-section,
+    .old-favorites-section {
+        padding: 18px 12px;
+    }
+
+    .menu-items,
+    .drink-items,
+    .dessert-items,
+    .old-favorites-items {
+        gap: 12px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .menu-item,
+    .drink-item,
+    .dessert-item,
+    .old-favorites-item {
+        flex: 0 0 85vw; /* large touch targets */
+        min-width: 180px;
+    }
+
+    .menu-item img,
+    .drink-item img,
+    .dessert-item img,
+    .old-favorites-item img {
+        border-radius: 14px;
+    }
+
+    /* guard against any accidental page-level horizontal scroll */
+    #menu, #menu-content, .background-menu { overflow-x: hidden; }
+}

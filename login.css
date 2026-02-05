@@ -1,0 +1,591 @@
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&display=swap');
+        
+#log-in {
+    background-image: url('background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 70%;
+    min-height: 48rem; /* allow the photo to grow for taller forms */
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    padding-bottom: 2rem; /* extra breathing room for buttons */
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    width: 50%;
+    max-width: 360px;
+    text-align: left;
+    position: absolute;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    height: auto;            /* let content determine height */
+    min-height: 28rem;      /* prevents collapsing */
+    backdrop-filter: blur(10px);
+    border: 2px solid white;
+    padding-bottom: 3rem;   /* extra space so buttons aren't flush to the bottom */
+}
+.reg-container{
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    width: 50%;
+    max-width: 520px;
+    text-align: left;
+    position: absolute;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    height: auto;            /* let form grow as needed */
+    min-height: 44rem;      /* sufficient space for inputs + buttons */
+    backdrop-filter: blur(10px);
+    border: 2px solid white;
+    padding-bottom: 3.5rem; /* prevent button clipping */
+}
+.reg-container h2{
+    text-align: center;
+    margin: 10px;
+    padding-right: 12px;
+    padding-bottom: 12px;
+}
+
+.input-group {
+    width: 250px;
+    margin-bottom: 20px;
+    position: relative;
+    
+}
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    padding-left: 40px; /* Space for the icon on the left */
+    border-radius: 6px;
+    border: none;
+    background-color: #222;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    background-repeat: no-repeat;
+    background-position: 10px center; /* Icon placement */
+}
+
+
+/* Email icon for the username input */
+#username {
+    background-image: url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/svgs/solid/envelope.svg');
+    background-size: 18px; /* Icon size */
+    background-position: 10px center; /* Position the icon inside */
+}
+
+/* Password icon for the password input */
+#password {
+    background-image: url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/svgs/solid/lock.svg');
+    background-size: 18px; /* Icon size */
+    background-position: 10px center; /* Position the icon inside */
+}
+
+label {
+    font-size: 18px;
+    color: #ddd;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background-color: #D9D9D9;
+    color: black;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 10px;
+    font-family: 'Abhaya Libre', serif;
+    
+}
+input[type="password"]{
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background-color: #D9D9D9;
+    color: black;
+    font-size: 16px;
+    outline: none;
+    font-family: 'Abhaya Libre', serif;
+}
+
+input::placeholder {
+    color: black;
+}
+
+.field-error {
+    color: #e74c3c;
+    font-size: 12px;
+    min-height: 1em;
+    display: block;
+    margin-top: 6px;
+}
+
+button[type="submit"] {
+    width: auto;           /* allow flexible button width */
+    min-width: 110px;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    background-color: #FFB90A;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: background-color 0.3s;
+    margin-left: 0;        /* alignment controlled by container */
+    text-decoration: none;
+    box-sizing: border-box;
+} 
+
+button[type="submit"]:hover {
+    background-color: #ff9a00;
+}
+
+.signup-link {
+    margin-top: 20px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #FFB90A;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+.login-container h2{
+    margin-top: 10px;
+    margin-bottom: 35px;
+    font-family: 'Playfair Display';
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-size: 2rem;
+}
+.remember-me {
+    display: flex;
+    align-items: center;
+}
+
+.remember-me input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #FFB90A; 
+}
+
+.remember-me label {
+    color: #ddd;
+    font-size: 14px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+#logo{
+    text-align: left; 
+    flex: 1;
+    margin-left: 10%;
+}
+#login-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 0; 
+}
+
+#logo h2 {
+    font-size: 60px;
+    color: white;
+    margin-top: 0; 
+    margin-bottom: 0;
+    line-height: 1.2;
+    font-family: 'Playfair Display';
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.social-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    margin: 0 10px; 
+    font-size: 24px; 
+    color: white; 
+    text-decoration: none; 
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ff9a00; 
+}
+.condition {
+    display: flex;
+    align-items: center;
+}
+
+.condition input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #FFB90A;
+    margin-left: 70px;
+}
+
+.condition label {
+    color: #ddd;
+    font-size: 12px;
+    cursor: pointer;
+
+}
+/* registration inputs: remove desktop-only left offsets and apply correct icons */
+#regUsername { margin: 0; }
+#regBday { margin: 0; }
+#regPassword { margin: 0; }
+#confirmPassword { margin: 0; }
+
+/* show envelope icon on registration email only */
+#regEmail { margin: 0; background-image: url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/svgs/solid/envelope.svg'); background-size: 18px; background-position: 12px center; background-repeat: no-repeat; }
+
+/* ensure username has no email affordance */
+#regUsername { background-image: none !important; padding-left: 12px !important; }
+
+.signupBtn {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+.signupBtn button {
+    padding: 10px 20px;
+    background-color: #ffb90A;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0.5rem 0;          /* vertical spacing between stacked buttons */
+    width: auto;
+    align-self: center;
+}
+.signupBtn { gap: 0.5rem; }
+
+.signupBtn p {
+    margin-top: 10px; 
+    color: #ddd; 
+    font-size: 14px;
+    padding-right: 25px;
+}
+.social-icons-register {
+    text-align: center;
+    margin-top: 0;
+    margin-right: 10px;
+}
+
+.social-icons-register a {
+    margin: 0 10px; 
+    font-size: 24px; 
+    color: white; 
+    text-decoration: none; 
+    transition: color 0.3s ease;
+}
+
+.social-icons-register a:hover {
+    color: #ff9a00; 
+}
+#login-text{
+    text-decoration: none;
+    color: white;
+}
+
+/* -----------------------------
+   Responsive (mobile-first) fixes
+   - Stack logo + form on small screens
+   - Override inline styles safely
+   - Keep desktop layout for wider viewports
+   ----------------------------- */
+@media (max-width: 767px) {
+    /* prevent side-scroll on very small devices */
+    html, body { overflow-x: hidden; }
+
+    /* make the login card use almost the full viewport width (reduce gutters) */
+    #log-in {
+        width: 100% !important;              /* wider on small screens */
+        max-width: 100vw !important;
+        margin: 0.5rem 0 !important;
+        height: auto !important;
+        display: block !important;           /* overrides inline flex */
+        padding: 0.5rem !important;          /* reduced chrome so form is wider */
+        border-radius: 10px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.20);
+        background-position: center;
+        box-sizing: border-box;
+    }
+
+    /* stack logo above the form but minimize its footprint */
+    #log-in > #logo { text-align: center; margin: 0 0 0.5rem 0; }
+    #login-logo { width: 64px; height: auto; margin: 0 auto 0.25rem; }
+    #logo h2 { font-size: 22px; color: #fff; margin: 0; }
+
+    /* make form panels occupy more horizontal space and reduce internal padding */
+    .login-container, .reg-container {
+        position: static !important;
+        transform: none !important;
+        width: calc(100% - 1rem) !important; /* wider than before */
+        max-width: none !important;
+        margin: 0 auto !important;
+        padding: 0.9rem 0.9rem !important;    /* reduced padding to increase usable width */
+        height: auto !important;
+        min-height: 20rem;                   /* reasonable minimum to avoid collapse */
+        background-color: rgba(255,255,255,0.06);
+        border: 1px solid rgba(255,255,255,0.06);
+        backdrop-filter: none;
+        box-sizing: border-box;
+    }
+
+    .login-container h2, .reg-container h2 { text-align: center; font-size: 1.4rem; margin-bottom: 0.5rem; }
+
+    /* inputs & buttons span full width but leave a consistent inner gutter so fields don't touch the edges */
+    .input-group, .input-group input, input[type="text"], input[type="email"], input[type="password"], textarea {
+        width: 100% !important;
+        max-width: calc(100% - 2.4rem); /* keeps a comfortable horizontal gutter on small screens */
+        margin: 0 auto;
+        padding-left: 12px;
+        padding-right: 12px;
+        border-radius: 12px;
+        font-size: 16px;
+        box-sizing: border-box;
+        display: block;
+    }
+
+    .input-group { margin-bottom: 10px; }
+
+    /* make buttons comfortably large but full-width */
+    #signupBtn, button[type="submit"], .signupBtn button {
+        width: 100% !important;
+        min-height: 44px;
+        padding: 12px 16px !important;
+        margin: 0.5rem 0 !important;
+        box-sizing: border-box;
+    }
+
+    .remember-me { flex-direction: row; gap: 8px; justify-content: flex-start; }
+    .remember-me p { margin-left: 0 !important; margin-top: 0.25rem; font-size: 13px; }
+
+    /* registration inputs: remove left margins coming from desktop rules */
+    #regUsername, #regEmail, #regBday, #regPassword, #confirmPassword { margin-left: 0 !important; }
+
+    /* social icons centered */
+    .social-icons, .social-icons-register { display: flex; justify-content: center; gap: 1rem; }
+
+    /* reduce visual chrome on very small screens and ensure panels can scroll internally */
+    .login-container, .reg-container { box-shadow: 0 6px 18px rgba(0,0,0,0.18); overflow: visible; }
+}
+
+/* High-specificity override: ensure Sign Up exactly matches Login (color, radius, hover, focus)
+   - placed late in the file so it cannot be accidentally overridden by earlier rules */
+#log-in .submit-group #signupBtn,
+#log-in .submit-group button[type="submit"] a,
+.login-container .submit-group #signupBtn {
+    background-color: #FFB90A !important;
+    border-radius: 25px !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+#log-in .submit-group #signupBtn:hover { background-color: #ff9a00 !important; }
+#log-in .submit-group #signupBtn:focus { outline: 3px solid rgba(255,185,10,0.18); outline-offset: 2px; }
+
+/* ensure login anchor inside button inherits styling */
+.submit-group button a { color: inherit; text-decoration: none; display: inline-block; width:100%; height:100%; }
+
+
+/* Tablet: mobile-like stacked layout but slightly larger */
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* make tablet behave like an enlarged mobile: stack panels, reduce chrome, increase readable sizes */
+    #log-in {
+        width: calc(100% - 3rem) !important;
+        max-width: 980px;
+        margin: 1rem auto !important;
+        display: block !important;
+        padding: 1.25rem !important;
+        border-radius: 12px;
+        min-height: 36rem;
+        box-sizing: border-box;
+    }
+
+    #logo { text-align: center; margin: 0 0 1rem 0; }
+    #login-logo { width: 96px; height: auto; }
+
+    /* stacked, slightly larger form panels */
+    .login-container, .reg-container {
+        position: static !important;
+        transform: none !important;
+        width: calc(100% - 2rem) !important;
+        max-width: 720px;
+        margin: 0 auto !important;
+        padding: 1.25rem !important;
+        min-height: 26rem;
+        background-color: rgba(255,255,255,0.06);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    /* slightly larger inputs & buttons for tablet comfort */
+    .input-group input, input[type="text"], input[type="email"], input[type="password"] {
+        font-size: 17px;
+        padding: 14px 14px;
+        max-width: calc(100% - 2rem);
+        margin: 0 auto;
+    }
+
+    #signupBtn, button[type="submit"], .signupBtn button {
+        min-height: 48px;
+        font-size: 17px;
+        width: 92%;
+        max-width: 460px;
+        margin: 0.6rem auto;
+        display: block;
+    }
+
+    /* keep action area visible on shorter tablets */
+    .signupBtn { margin-top: auto; }
+}
+
+/* Safety anchoring: keep panels visually contained inside the background image */
+#log-in { position: relative; overflow: hidden; box-sizing: border-box; }
+.login-container, .reg-container { box-sizing: border-box; overflow: auto; max-width: min(48%, 460px); width: min(46%, 420px); right: 6%; left: auto; }
+
+/* hide-by-default for accessibility: keep in DOM but invisible until requested */
+.reg-container[hidden], .reg-container[aria-hidden="true"] { display: none !important; visibility: hidden !important; opacity: 0 !important; }
+
+/* Make registration visually match the login panel (translucent overlay, inputs, shadows, radius) */
+.reg-container[aria-hidden="false"], .reg-container:not([hidden]) {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background-color: rgba(255,255,255,0.20) !important; /* same translucent overlay as login */
+    color: #eee !important; /* light text to sit on the photo */
+    border: 2px solid rgba(255,255,255,0.25) !important;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.28) !important;
+    z-index: 1200 !important;
+    padding: 1.25rem !important;
+    border-radius: 25px !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+/* form fields inside visible reg panel should match login inputs (light background, dark text) */
+.reg-container[aria-hidden="false"] input[type="text"],
+.reg-container[aria-hidden="false"] input[type="email"],
+.reg-container[aria-hidden="false"] input[type="password"] {
+    background-color: #D9D9D9 !important;
+    color: #111 !important;
+    border-radius: 12px !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* Ensure focus/hover states match the login panel */
+.reg-container[aria-hidden="false"] input:focus { outline: 3px solid rgba(255,185,10,0.12); outline-offset: 2px; }
+.reg-container[aria-hidden="false"] .signupBtn button { background-color: #FFB90A; color: #fff; border-radius: 25px; }
+.reg-container[aria-hidden="false"] .signupBtn button:hover { background-color: #ff9a00; }
+
+/* Tablet / small-laptop: center panels but constrain them to the photo */
+@media (min-width: 1025px) and (max-width: 1366px) {
+    /* laptop: allow larger text containers so lines are longer */
+    #log-in { min-height: 56rem; width: 78%; }
+    .login-container, .reg-container {
+        position: absolute;
+        top: 50%;
+        left: 60%;                             /* shift slightly to give logo more room */
+        transform: translate(-50%,-50%);
+        max-width: 720px;                      /* allow wider text blocks */
+        width: min(720px, 54%);
+        right: 6%;
+        padding-bottom: 3rem;
+        box-sizing: border-box;
+    }
+
+    /* let input fields expand inside the larger container */
+    .login-container input, .reg-container input { max-width: calc(100% - 3rem); }
+}
+
+/* Large desktops: ensure panels remain anchored */
+@media (min-width: 1367px) {
+    .login-container, .reg-container { left: 62%; transform: translate(-50%,-50%); }
+
+    /* Make primary actions consistent on large desktops (fixes 1440px mismatch) */
+    #log-in .submit-group #signupBtn,
+    #log-in .submit-group button[type="submit"],
+    .signupBtn button {
+        min-width: 160px;            /* match visual weight of Login */
+        width: auto !important;
+        padding: 14px 26px !important;
+        font-size: 17px !important;
+        border-radius: 25px !important;
+    }
+
+    /* ensure any anchor inside the login button fills the button */
+    .submit-group button a { display: inline-block; width:100%; height:100%; }
+}
+
+/* Fluid typography and sizes for all screens */
+.login-container h2, .reg-container h2 {
+    font-size: clamp(1.25rem, 2.2vw, 2rem);
+}
+.login-container, .reg-container {
+    width: clamp(280px, 40vw, 520px);
+    max-width: 92%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.login-container form, .reg-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    flex: 1 1 auto;              /* allow form to grow/shrink */
+    overflow: auto;             /* enables internal scrolling on short viewports */
+    padding-bottom: 0.5rem;
+    box-sizing: border-box;
+}
+
+/* Keep the action area visible: push it to the bottom and make it sticky when form scrolls */
+.signupBtn { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.signupBtn button { width: min(100%, 320px); }
+
+/* Height-aware rules: when viewport is short, cap panel height and make the form scrollable */
+@media (max-height: 700px) {
+    #log-in { min-height: auto; padding-bottom: 1rem; }
+    .login-container, .reg-container { max-height: calc(100vh - 5.2rem); overflow: hidden; }
+    .login-container form, .reg-container form { max-height: calc(100vh - 12.5rem); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+    .signupBtn { position: sticky; bottom: 0; background: linear-gradient(rgba(255,255,255,0.02), rgba(255,255,255,0)); padding-top: 0.5rem; }
+}
+
+/* Very small phones: slightly smaller input font so content fits better */
+@media (max-width: 360px) and (max-height: 740px) {
+    input[type="text"], input[type="email"], input[type="password"] { font-size: 15px; padding: 10px 12px; }
+    .login-container { padding: 0.6rem; }
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+}

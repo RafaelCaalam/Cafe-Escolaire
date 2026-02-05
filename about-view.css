@@ -1,0 +1,96 @@
+@media screen and (max-width: 1024px) {
+    .contact-box{
+        top: 37rem;
+        left: 13rem;
+    }
+    .image-container img{
+        width: 400px;
+        height: 700px;
+    }
+    .content{
+        padding-left: 100px;
+    }
+}
+
+@media screen and (max-width: 768px){
+    #first-paragraph{
+        font-size: 65px;
+    }
+    #second-paragraph{
+        font-size: 17px;
+    }
+    .image-section img{
+        position: absolute; 
+        top: 12rem;
+        width: 350px;
+        height: 450px;
+    }
+    .contact-box{
+        top: 30rem;
+        padding: 20;
+        left: 35px;
+    }
+    .container{
+        padding: 0;
+        height: 135rem;
+    }
+    .text-section h1{
+        font-size: 6rem;
+        margin-left: 60px;
+    }   
+    .text-section{
+        position: absolute;
+        top: 9rem;
+        right: 0;
+        width: 100%;
+    }
+    .content{
+        position: absolute;
+        top: 100rem;
+        right: 7rem;
+        max-width: 100%;
+    }
+    .stats{
+        position: absolute;
+        top: 25rem;
+    }
+    .image-container img{
+        position: absolute;
+        left: 5rem;
+        top: 150rem;
+        width: 600px;
+        height: 400px;
+    }
+
+}
+@media screen and (max-width: 425px){
+    .image-section img{
+        top: 25px;
+        left: 37px;
+    }
+    .text-section{
+        max-width: 100%;
+        top: 28rem;
+    }
+    .contact-box{
+        top: 18rem;
+    }
+    .content{
+        top: 115rem;
+    }
+    .stats{
+        margin-top: 120px;
+    }
+    .container{
+        height: 125rem;
+    }
+    .image-container img{
+        top: 170rem;
+        left: 6rem;
+        height: 250px;
+        width: 250px;
+    }
+    .container{
+        height: 142rem;
+    }
+}

@@ -1,0 +1,53 @@
+/* Contact — responsive, grid-based layout for all devices */
+:root{
+    --container-max:1100px;
+    --accent:#FF120A;
+    --radius:12px;
+}
+
+/* Base layout for the contact area */
+.contact-grid{
+    max-width: var(--container-max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    padding: 3rem 1rem;
+    box-sizing: border-box;
+}
+
+.contact-places{ display:flex; gap:1rem; margin-top:1rem; }
+
+#placing, #Adress{ max-width:100%; height:auto; display:block; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08);} 
+
+#info{ border:2px solid #eee; padding:1rem; border-radius:8px; background:#fff; box-sizing:border-box; }
+
+/* Form column */
+.contact-container{ background:#fff; padding:1.25rem; border-radius:var(--radius); box-shadow:0 8px 30px rgba(0,0,0,0.06);} 
+.contact-container form{ display:grid; gap:1rem; }
+
+.contact-container input[type="text"],
+.contact-container input[type="email"],
+.contact-container textarea{ width:100%; box-sizing:border-box; padding:0.9rem 1rem; border-radius:12px; border:2px solid var(--accent); font-size:16px; color:#222; background:#fff; }
+.contact-container textarea{ min-height:140px; resize:vertical; }
+.contact-container input[type="submit"]{ background:var(--accent); color:#fff; border:none; padding:0.85rem 1.25rem; border-radius:12px; font-weight:700; cursor:pointer; justify-self:start; }
+
+/* Utility */
+.sr-only{ position:absolute !important; height:1px; width:1px; overflow:hidden; clip:rect(1px, 1px, 1px, 1px); white-space:nowrap; }
+
+/* Responsive breakpoints */
+@media (max-width: 1024px){
+    .contact-grid{ grid-template-columns: 1fr; padding:2rem 1rem; }
+}
+
+@media (max-width: 425px){
+    .contact-container input[type="text"], .contact-container input[type="email"]{ padding:0.75rem; }
+    .contact-container textarea{ min-height:120px; }
+    .contact-grid{ gap:1rem; padding:1.25rem; }
+}
+
+/* Prevent accidental horizontal overflow */
+#contact, .contact-grid { overflow-x: hidden; }
+
+
